@@ -14,7 +14,7 @@ import { renderOgImage } from '@/lib/og';
  */
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
-  const projects = await getCollection('projects');
+  const projects = await getCollection('projects', ({ data }) => data.visible);
 
   return [
     ...posts.map((post) => ({

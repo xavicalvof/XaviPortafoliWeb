@@ -1,0 +1,136 @@
+---
+import type { Language } from '@/lib/i18n';
+import '@/styles/home.css';
+import Picture from '@/components/ui/Picture.astro';
+import { home, localLink } from '@/lib/portfolio';
+import { withBase } from '@/lib/url';
+export interface Props {
+  language: Language;
+}
+const { language } = Astro.props;
+const labels = {
+  ca: {
+    about: 'Qui soc?',
+    toolsHeading: 'Quines eines utilitzo?',
+    words: [
+      'Artista 3D',
+      'Temps real',
+      'Producció virtual',
+      'Art + tecnologia',
+    ],
+    intro:
+      'Creo escenaris i experiències en temps real, combinant sensibilitat artística i desenvolupament tècnic.',
+    more: 'Més sobre mi',
+    tool: 'Unreal Engine és la principal eina que utilitzo per crear entorns 3D, preparar escenaris per a producció virtual i desenvolupar experiències immersives.',
+  },
+  es: {
+    about: '¿Quién soy?',
+    toolsHeading: '¿Qué herramientas utilizo?',
+    words: [
+      'Artista 3D',
+      'Tiempo real',
+      'Producción virtual',
+      'Arte + tecnología',
+    ],
+    intro:
+      'Creo escenarios y experiencias en tiempo real, combinando sensibilidad artística y desarrollo técnico.',
+    more: 'Más sobre mí',
+    tool: 'Unreal Engine es la principal herramienta que utilizo para crear entornos 3D, preparar escenarios para producción virtual y desarrollar experiencias inmersivas.',
+  },
+  en: {
+    about: 'Who am I?',
+    toolsHeading: 'What I Use',
+    words: ['3D Artist', 'Real Time', 'Virtual Production', 'Art + Technology'],
+    intro:
+      'I create real-time environments and experiences, combining artistic sensibility and technical development.',
+    more: 'More about me',
+    tool: 'Unreal Engine is my main tool for creating 3D environments, preparing virtual production scenes and developing immersive experiences.',
+  },
+}[language];
+const software = [
+  ['blender', 'Blender'],
+  ['davinciresolve', 'DaVinci Resolve'],
+  ['zbrush', 'ZBrush'],
+  ['substance', 'Adobe Substance 3D'],
+];
+---
+
+<h1 class="sr-only">Xavi Calvo</h1>
+<div class="home-sequence">
+  <div class="sequence-stage">
+    <figure class="sequence-slide">
+      <Picture
+        src={home.image}
+        alt=""
+        widths={[768, 1200, 1920]}
+        sizes="100vw"
+        loading="eager"
+        fetchpriority="high"
+      />
+    </figure>
+  </div>
+</div>
+
+<section
+  class="home-about portfolio-container"
+  aria-labelledby="home-about-title"
+>
+  <div class="home-section-heading">
+    <span class="home-index" aria-hidden="true">01</span><h2
+      id="home-about-title"
+    >
+      {labels.about}
+    </h2>
+  </div>
+  <div class="home-about-copy">
+    <ul class="identity-words">
+      {labels.words.map((word) => <li>{word}</li>)}
+    </ul>
+    <p class="home-introduction">{labels.intro}</p>
+    <a class="home-more" href={localLink('/about/', language)}
+      >{labels.more} <span aria-hidden="true">↗</span></a
+    >
+  </div>
+</section>
+
+<section
+  class="home-tools portfolio-container"
+  aria-labelledby="home-tools-title"
+>
+  <div class="home-section-heading">
+    <span class="home-index" aria-hidden="true">02</span><h2
+      id="home-tools-title"
+    >
+      {labels.toolsHeading}
+    </h2>
+  </div>
+  <div class="primary-tool">
+    <img
+      src={withBase('/logos/software/unrealengine.svg')}
+      class="unreal-logo"
+      alt="Unreal Engine"
+      width="220"
+      height="220"
+      loading="lazy"
+    />
+    <div><h3>Unreal Engine</h3><p>{labels.tool}</p></div>
+  </div>
+  <div class="secondary-tools">
+    {
+      software.map(([file, name]) => (
+        <div class="software-item">
+          <>
+            <img
+              src={withBase(`/logos/software/${file}.svg`)}
+              alt=""
+              width="60"
+              height="60"
+              loading="lazy"
+            />
+            <span>{name}</span>
+          </>
+        </div>
+      ))
+    }
+  </div>
+</section>

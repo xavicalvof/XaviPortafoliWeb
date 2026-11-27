@@ -5,8 +5,10 @@ import Header from '@/components/common/Header.astro';
 import Footer from '@/components/common/Footer.astro';
 import Picture from '@/components/ui/Picture.astro';
 import GalleryView from './GalleryView.astro';
+import HomeView from './HomeView.astro';
 import ImageLightbox from './ImageLightbox.astro';
 import { imagePresentation } from '@/lib/image-presentation';
+import { projectImages } from '@/lib/project-images';
 import ContactForm from './ContactForm.astro';
 import { getTranslations } from '@/lib/i18n';
 import {
@@ -28,13 +30,20 @@ const language = pageLanguage(Astro.url);
 const t = copy[language];
 const nav = getTranslations(language);
 const link = (path: string) => localLink(path, language);
-const projects = (await getCollection('projects')).sort(
+const projects = (await getCollection('projects', ({ data }) => data.visible)).sort(
   (a, b) => projectOrder.indexOf(a.id) - projectOrder.indexOf(b.id),
 );
 const project = projects.find((p) => p.id === slug);
 const translated = (p: CollectionEntry<'projects'>) =>
   language === 'ca' ? p.data : (p.data.translations?.[language] ?? p.data);
+const coverRatio = (p: CollectionEntry<'projects'>) =>
+  p.data.coverOrientation === 'portrait'
+    ? p.data.cover
+      ? `${p.data.cover.width} / ${p.data.cover.height}`
+      : '3 / 4'
+    : '16 / 9';
 const editorial = project ? translated(project) : undefined;
+const gallery = project ? projectImages(project.data) : [];
 const nextProject =
   projects[(projects.findIndex((p) => p.id === slug) + 1) % projects.length];
 const title =
@@ -54,33 +63,9 @@ const title =
   description={page === 'home' ? t.hero : `${title} — Xavi Calvo`}
   ogImage={page === 'detail' ? project?.data.cover?.src : home.image.src}
 >
-  <Header overlay={page === 'home'} />
+  <Header />
   <main id="main" tabindex="-1">
-    {
-      page === 'home' && (
-        <section
-          class="home-hero"
-          style={`--hero-position: ${home.focalPoint}`}
-        >
-          <Picture
-            src={home.image}
-            alt=""
-            widths={[768, 1200, 1920]}
-            sizes="100vw"
-            loading="eager"
-            fetchpriority="high"
-            class="hero-image"
-          />
-          <div class="hero-copy">
-            <>
-              <h1>{home.title}</h1>
-              <p>{t.hero}</p>
-            </>
-          </div>
-          <span class="hero-credit">{t.aiNotice}</span>
-        </section>
-      )
-    }
+    {page === 'home' && <HomeView language={language} />}
     {
       page === 'work' && (
         <section class="portfolio-container page-section">
@@ -88,7 +73,11 @@ const title =
             <h1 class="page-title">{nav.projects}</h1>
             <div class="work-grid">
               {projects.map((p, index) => (
-                <a class="work-card" href={link(`/work/${p.id}/`)}>
+                <a
+                  class="work-card"
+                  style={`--cover-ratio: ${coverRatio(p)}`}
+                  href={link(`/work/${p.id}/`)}
+                >
                   {p.data.cover ? (
                     <Picture
                       src={p.data.cover}
@@ -123,74 +112,77 @@ const title =
             </a>
             <h1 class="page-title">{editorial.title}</h1>
           </>
-          <div class="detail-cover-frame">
-            {project.data.cover ? (
-              <button
-                type="button"
-                class="project-image-trigger"
-                data-gallery-image
-                data-src={project.data.cover.src}
-                data-title={editorial.title}
-                data-ratio={imagePresentation(project.data.cover).ratio}
-                data-position={imagePresentation(project.data.cover).position}
-                aria-label={editorial.title}
-                aria-haspopup="dialog"
-              >
-                <Picture
-                  src={project.data.cover}
-                  alt={editorial.title}
-                  widths={[400, 800, 1200]}
-                  sizes="(min-width: 1001px) 30vw, (min-width: 601px) 46vw, 92vw"
-                  loading="eager"
-                  fetchpriority="high"
-                  class="detail-cover"
-                />
-              </button>
-            ) : (
-              <div class="detail-cover-placeholder">{t.coverPending}</div>
-            )}
-          </div>
-          <div class="detail-context">
-            <div>
-              <h2>{t.context}</h2>
-              <p>{editorial.context}</p>
-              <h2>{t.contribution}</h2>
-              {editorial.contribution && <p>{editorial.contribution}</p>}
-              {project.data.links?.live && (
-                <a
-                  class="line-link"
-                  href={project.data.links.live}
-                  target="_blank"
-                  rel="noopener noreferrer"
+          <div class="detail-overview">
+            <div
+              class="detail-cover-frame"
+              style={`--cover-ratio: ${coverRatio(project)}`}
+            >
+              {project.data.cover ? (
+                <button
+                  type="button"
+                  class="project-image-trigger"
+                  data-gallery-image
+                  data-src={project.data.cover.src}
+                  data-title={editorial.title}
+                  data-ratio={imagePresentation(project.data.cover).ratio}
+                  data-position={imagePresentation(project.data.cover).position}
+                  aria-label={editorial.title}
+                  aria-haspopup="dialog"
                 >
-                  {t.course} ↗
-                </a>
+                  <Picture
+                    src={project.data.cover}
+                    alt={editorial.title}
+                    widths={[400, 800, 1200]}
+                    sizes="(max-width: 600px) 100px, 220px"
+                    loading="eager"
+                    fetchpriority="high"
+                    class="detail-cover"
+                  />
+                </button>
+              ) : (
+                <div class="detail-cover-placeholder">{t.coverPending}</div>
               )}
             </div>
-            {
-              <dl>
-                {[
-                  [t.period, editorial.period],
-                  [t.role, editorial.role],
-                  [t.tools, project.data.tech.join(' · ')],
-                  [t.client, project.data.client],
-                ].map(
-                  ([label, value]) =>
-                    value && (
-                      <div>
-                        <dt>{label}</dt>
-                        <dd>{value}</dd>
-                      </div>
-                    ),
+            <div class="detail-context">
+              <div>
+                <h2>{t.context}</h2>
+                <p>{editorial.context}</p>
+                {project.data.links?.live && (
+                  <a
+                    class="line-link"
+                    href={project.data.links.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {t.course} ↗
+                  </a>
                 )}
-              </dl>
-            }
+              </div>
+              {
+                <dl>
+                  {[
+                    [t.period, editorial.period],
+                    [t.role, editorial.role],
+                    [t.tools, project.data.tech.join(' · ')],
+                    [t.client, project.data.client],
+                  ].map(
+                    ([label, value]) =>
+                      value && (
+                        <div>
+                          <dt>{label}</dt>
+                          <dd>{value}</dd>
+                        </div>
+                      ),
+                  )}
+                </dl>
+              }
+            </div>
           </div>
-          {project.data.images && project.data.images.length > 0 && (
+          {gallery.length > 0 && (
             <section>
               <h2>{t.process}</h2>
               <div class="detail-images">
-                {project.data.images.map((img) => (
+                {gallery.map((img) => (
                   <figure>
                     <button
                       type="button"
@@ -216,7 +208,9 @@ const title =
           )}
           <ImageLightbox language={language} />
           <nav class="detail-navigation" aria-label={nav.projects}>
-            <a href={link('/work/')}>← {t.back}</a>
+            <a class="back-link" href={link('/work/')}>
+              ← {t.back}
+            </a>
             {nextProject && (
               <a href={link(`/work/${nextProject.id}/`)}>{t.next} →</a>
             )}
@@ -236,7 +230,7 @@ const title =
                     <Picture
                       src={serviceImages[index]!}
                       alt={name}
-                      sizes="(min-width: 1000px) 30vw, 92vw"
+                      sizes="(min-width: 1001px) 30vw, (min-width: 601px) 46vw, 92vw"
                     />
                   ) : (
                     <div class="service-placeholder">
@@ -244,8 +238,13 @@ const title =
                       <small>{t.imagePending}</small>
                     </div>
                   )}
-                  <h2>{name}</h2>
-                  <p>{description}</p>
+                  <div class="service-copy">
+                    <span class="service-number" aria-hidden="true">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
+                    <h2>{name}</h2>
+                    <p>{description}</p>
+                  </div>
                 </article>
               ))}
             </div>
@@ -327,5 +326,8 @@ const title =
       )
     }
   </main>
-  {page !== 'home' && <Footer />}
+  <Footer />
 </BaseLayout>
+<script>
+  import '@/lib/masonry';
+</script>

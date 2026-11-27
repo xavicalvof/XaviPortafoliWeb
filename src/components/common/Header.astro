@@ -17,7 +17,7 @@ const active = (href: string) =>
   class:list={['site-header', { 'site-header--overlay': overlay }]}
   data-pagefind-ignore
 >
-  <div class="header-container">
+  <div class="header-container portfolio-container">
     <a
       href={localLink('/', language)}
       class="brand"
@@ -88,7 +88,7 @@ const active = (href: string) =>
   }
   .header-container {
     min-height: 108px;
-    padding: 16px 4vw;
+    padding-block: 16px;
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;

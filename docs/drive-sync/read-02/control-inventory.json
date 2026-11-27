@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "kind": "google-docs-trusted-read-context",
+  "target": {
+    "documentId": "1Ip8h_51g7JUlGBa3rySRva38HY1zbaKE1VNc-p5NEos",
+    "title": "Projectes",
+    "revisionId": "ANLCKQmD7JtTsJC-3yWpJFKA7lMCb6ipyWHF10apPofJ6Z7AAaCCa_EdV1ZwBtVy2SKjPV-tEzFNM7t1pXH6U4kuub6t34svP4XVfKfmIhs",
+    "documentUrl": "https://docs.google.com/document/d/1Ip8h_51g7JUlGBa3rySRva38HY1zbaKE1VNc-p5NEos",
+    "selectedTabId": null
+  },
+  "dropdownMetadata": {
+    "status": "unavailable",
+    "resolvedTool": null,
+    "authoritative": false,
+    "count": 0
+  },
+  "derivedControlInventory": {
+    "hasProtectedControls": false,
+    "authoritativeDropdownCount": 0,
+    "opaqueControlCount": 0,
+    "nativeElementCounts": {},
+    "tabsScanned": [
+      "t.0"
+    ],
+    "controls": [],
+    "nativeElements": []
+  },
+  "editGuidance": {
+    "advisoryOnly": true,
+    "requiresTargetedPreservation": false,
+    "recommendedBehavior": "No protected controls were detected in the scanned scope.",
+    "warnings": []
+  }
+}

@@ -1,0 +1,4005 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Action completed."
+    }
+  ],
+  "structuredContent": {
+    "documentId": "1Ip8h_51g7JUlGBa3rySRva38HY1zbaKE1VNc-p5NEos",
+    "title": "Projectes",
+    "revisionId": "ANLCKQmD7JtTsJC-3yWpJFKA7lMCb6ipyWHF10apPofJ6Z7AAaCCa_EdV1ZwBtVy2SKjPV-tEzFNM7t1pXH6U4kuub6t34svP4XVfKfmIhs",
+    "suggestionsViewMode": "SUGGESTIONS_INLINE",
+    "url": null,
+    "body": null,
+    "tabs": [
+      {
+        "tabId": "t.0",
+        "title": "Tab 1",
+        "parentTabId": null,
+        "index": 0,
+        "nestingLevel": null,
+        "iconEmoji": null,
+        "body": {
+          "content": [
+            {
+              "endIndex": 1,
+              "sectionBreak": {
+                "sectionStyle": {
+                  "columnSeparatorStyle": "NONE",
+                  "contentDirection": "LEFT_TO_RIGHT",
+                  "sectionType": "CONTINUOUS"
+                }
+              }
+            },
+            {
+              "startIndex": 1,
+              "endIndex": 37,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 1,
+                    "endIndex": 37,
+                    "textRun": {
+                      "content": "Projectes — Contingut del portafoli\n",
+                      "textStyle": {
+                        "bold": true,
+                        "fontSize": {
+                          "magnitude": 22,
+                          "unit": "PT"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "headingId": "h.3cd03rqsch9r",
+                  "namedStyleType": "TITLE",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 8,
+                    "unit": "PT"
+                  },
+                  "keepWithNext": true
+                }
+              }
+            },
+            {
+              "startIndex": 37,
+              "endIndex": 60,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 37,
+                    "endIndex": 60,
+                    "textRun": {
+                      "content": "Guia d’ús del document\n",
+                      "textStyle": {
+                        "bold": true,
+                        "fontSize": {
+                          "magnitude": 15,
+                          "unit": "PT"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "headingId": "h.73l8ulsppicj",
+                  "namedStyleType": "HEADING_1",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "magnitude": 16,
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 8,
+                    "unit": "PT"
+                  },
+                  "keepWithNext": true
+                }
+              }
+            },
+            {
+              "startIndex": 60,
+              "endIndex": 444,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 60,
+                    "endIndex": 443,
+                    "textRun": {
+                      "content": "Document de referència per als textos del portafoli. Les fitxes utilitzen els mateixos camps i estan redactades en català amb un to professional. Cada descripció presenta primer el projecte i el repte en to neutre, i després concreta l’aportació personal. La primera persona s’utilitza de manera discreta, evitant la repetició de «vaig» i mantenint els crèdits dels equips implicats.",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 443,
+                    "endIndex": 444,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 444,
+              "endIndex": 785,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 444,
+                    "endIndex": 785,
+                    "textRun": {
+                      "content": "Per a Codex: cada encapçalament de projecte identifica una fitxa independent. «Període» indica les dates de participació, no les d’estrena. Utilitza «Descripció» com a text principal. No completis dades absents ni converteixis notes pendents en afirmacions. L’apartat final «Revisió editorial — Notes internes» no és contingut per publicar.\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 785,
+              "endIndex": 786,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 785,
+                    "endIndex": 786,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 786,
+              "endIndex": 807,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 786,
+                    "endIndex": 807,
+                    "textRun": {
+                      "content": "Berlín — Temporada 1\n",
+                      "textStyle": {
+                        "bold": true,
+                        "fontSize": {
+                          "magnitude": 15,
+                          "unit": "PT"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "headingId": "h.t6cin7n1f9ry",
+                  "namedStyleType": "HEADING_1",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "magnitude": 16,
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 8,
+                    "unit": "PT"
+                  },
+                  "keepWithNext": true
+                }
+              }
+            },
+            {
+              "startIndex": 807,
+              "endIndex": 846,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 807,
+                    "endIndex": 815,
+                    "textRun": {
+                      "content": "Període:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 815,
+                    "endIndex": 846,
+                    "textRun": {
+                      "content": " febrer de 2023 – juny de 2023\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 846,
+              "endIndex": 946,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 846,
+                    "endIndex": 853,
+                    "textRun": {
+                      "content": "Càrrec:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 853,
+                    "endIndex": 946,
+                    "textRun": {
+                      "content": " Supervisor del departament d’art virtual (VAD) i director tècnic d’Unreal Engine en rodatge\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 946,
+              "endIndex": 970,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 946,
+                    "endIndex": 953,
+                    "textRun": {
+                      "content": "Client:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 953,
+                    "endIndex": 970,
+                    "textRun": {
+                      "content": " Vancouver Media\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 970,
+              "endIndex": 1429,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 970,
+                    "endIndex": 982,
+                    "textRun": {
+                      "content": "Descripció: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 982,
+                    "endIndex": 1429,
+                    "textRun": {
+                      "content": "Recreació d’un aeròdrom real amb Unreal Engine per al rodatge en un volum LED. L’entorn en temps real permet adaptar les dimensions de la pista, la il·luminació, l’hora del dia, els recorreguts i les velocitats a les necessitats de cada pla. Com a supervisor a Magic Fennec, la meva tasca incloïa el desenvolupament i la supervisió del contingut, l’ajust dels escenaris durant el rodatge i el suport al funcionament de la infraestructura tècnica.\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 1429,
+              "endIndex": 1442,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 1429,
+                    "endIndex": 1436,
+                    "textRun": {
+                      "content": "Tipus: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 1436,
+                    "endIndex": 1441,
+                    "textRun": {
+                      "content": "Serie",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 1441,
+                    "endIndex": 1442,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 1442,
+              "endIndex": 1443,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 1442,
+                    "endIndex": 1443,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 1443,
+              "endIndex": 1464,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 1443,
+                    "endIndex": 1464,
+                    "textRun": {
+                      "content": "Berlín — Temporada 2\n",
+                      "textStyle": {
+                        "bold": true,
+                        "fontSize": {
+                          "magnitude": 15,
+                          "unit": "PT"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "headingId": "h.iqciao2crm1v",
+                  "namedStyleType": "HEADING_1",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "magnitude": 16,
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 8,
+                    "unit": "PT"
+                  },
+                  "keepWithNext": true
+                }
+              }
+            },
+            {
+              "startIndex": 1464,
+              "endIndex": 1504,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 1464,
+                    "endIndex": 1472,
+                    "textRun": {
+                      "content": "Període:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 1472,
+                    "endIndex": 1504,
+                    "textRun": {
+                      "content": " febrer de 2025 – agost de 2025\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 1504,
+              "endIndex": 1578,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 1504,
+                    "endIndex": 1511,
+                    "textRun": {
+                      "content": "Càrrec:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 1511,
+                    "endIndex": 1578,
+                    "textRun": {
+                      "content": " Artista d’entorns 3D i director tècnic d’Unreal Engine en rodatge\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 1578,
+              "endIndex": 1602,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 1578,
+                    "endIndex": 1585,
+                    "textRun": {
+                      "content": "Client:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 1585,
+                    "endIndex": 1602,
+                    "textRun": {
+                      "content": " Vancouver Media\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 1602,
+              "endIndex": 2038,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 1602,
+                    "endIndex": 1614,
+                    "textRun": {
+                      "content": "Descripció: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 1614,
+                    "endIndex": 2038,
+                    "textRun": {
+                      "content": "Creació d’escenaris amb Unreal Engine per al plató de producció virtual de la segona temporada de Berlín. El projecte incloïa diverses carreteres nocturnes, amb un control precís de la il·luminació i el detall, i un entorn que combinava Gaussian splatting amb elements de 3D convencional. La meva responsabilitat se centrava en la creació dels escenaris i en la integració d’aquestes tècniques per utilitzar-les en rodatge.\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2038,
+              "endIndex": 2039,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2038,
+                    "endIndex": 2039,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2039,
+              "endIndex": 2052,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2039,
+                    "endIndex": 2046,
+                    "textRun": {
+                      "content": "Tipus: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2046,
+                    "endIndex": 2051,
+                    "textRun": {
+                      "content": "Serie",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2051,
+                    "endIndex": 2052,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2052,
+              "endIndex": 2053,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2052,
+                    "endIndex": 2053,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2053,
+              "endIndex": 2072,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2053,
+                    "endIndex": 2072,
+                    "textRun": {
+                      "content": "El refugio atómico\n",
+                      "textStyle": {
+                        "bold": true,
+                        "fontSize": {
+                          "magnitude": 15,
+                          "unit": "PT"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "headingId": "h.5za2m18nj5zn",
+                  "namedStyleType": "HEADING_1",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "magnitude": 16,
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 8,
+                    "unit": "PT"
+                  },
+                  "keepWithNext": true
+                }
+              }
+            },
+            {
+              "startIndex": 2072,
+              "endIndex": 2111,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2072,
+                    "endIndex": 2080,
+                    "textRun": {
+                      "content": "Període:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2080,
+                    "endIndex": 2111,
+                    "textRun": {
+                      "content": " gener de 2024 – agost de 2024\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2111,
+              "endIndex": 2185,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2111,
+                    "endIndex": 2118,
+                    "textRun": {
+                      "content": "Càrrec:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2118,
+                    "endIndex": 2185,
+                    "textRun": {
+                      "content": " Artista d’entorns 3D i director tècnic d’Unreal Engine en rodatge\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2185,
+              "endIndex": 2209,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2185,
+                    "endIndex": 2192,
+                    "textRun": {
+                      "content": "Client:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2192,
+                    "endIndex": 2209,
+                    "textRun": {
+                      "content": " Vancouver Media\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2209,
+              "endIndex": 2676,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2209,
+                    "endIndex": 2221,
+                    "textRun": {
+                      "content": "Descripció: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2221,
+                    "endIndex": 2676,
+                    "textRun": {
+                      "content": "Desenvolupament d’un ampli conjunt d’escenaris en temps real per al plató de producció virtual i per a les pantalles que simulaven les vistes a l’exterior del búnquer. Els entorns incorporaven variants d’il·luminació per representar diferents moments del dia. La meva tasca consistia a sisseñar i crear aquests escenaris, gestionar el volum de contingut i adaptar-lo a les necessitats de cada seqüència amb la supervisió directe del DOP en cada escenari.\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2676,
+              "endIndex": 2677,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2676,
+                    "endIndex": 2677,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2677,
+              "endIndex": 2690,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2677,
+                    "endIndex": 2684,
+                    "textRun": {
+                      "content": "Tipus: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2684,
+                    "endIndex": 2689,
+                    "textRun": {
+                      "content": "Serie",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2689,
+                    "endIndex": 2690,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2690,
+              "endIndex": 2691,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2690,
+                    "endIndex": 2691,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2691,
+              "endIndex": 2710,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2691,
+                    "endIndex": 2710,
+                    "textRun": {
+                      "content": "Llotja de Mallorca\n",
+                      "textStyle": {
+                        "bold": true,
+                        "fontSize": {
+                          "magnitude": 15,
+                          "unit": "PT"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "headingId": "h.t616ktpgdc0o",
+                  "namedStyleType": "HEADING_1",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "magnitude": 16,
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 8,
+                    "unit": "PT"
+                  },
+                  "keepWithNext": true
+                }
+              }
+            },
+            {
+              "startIndex": 2710,
+              "endIndex": 2736,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2710,
+                    "endIndex": 2718,
+                    "textRun": {
+                      "content": "Període:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2718,
+                    "endIndex": 2736,
+                    "textRun": {
+                      "content": " novembre de 2024\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2736,
+              "endIndex": 2765,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2736,
+                    "endIndex": 2743,
+                    "textRun": {
+                      "content": "Càrrec:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2743,
+                    "endIndex": 2765,
+                    "textRun": {
+                      "content": " Artista d’entorns 3D\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2765,
+              "endIndex": 2782,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2765,
+                    "endIndex": 2772,
+                    "textRun": {
+                      "content": "Client:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2772,
+                    "endIndex": 2782,
+                    "textRun": {
+                      "content": " Mediapro\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 2782,
+              "endIndex": 3108,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 2782,
+                    "endIndex": 2794,
+                    "textRun": {
+                      "content": "Descripció: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 2794,
+                    "endIndex": 3107,
+                    "textRun": {
+                      "content": "Reconstrucció del model 3D de la Llotja de Mallorca a partir d’una captura fotogramètrica amb zones incompletes i errors de geometria. La meva intervenció va abastar la neteja de la malla i el remodelatge dels elements que no es podien recuperar de la captura original, com el terra, les finestres i les columnes.",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3107,
+                    "endIndex": 3108,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3108,
+              "endIndex": 3109,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3108,
+                    "endIndex": 3109,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3109,
+              "endIndex": 3125,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3109,
+                    "endIndex": 3116,
+                    "textRun": {
+                      "content": "Tipus: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3116,
+                    "endIndex": 3124,
+                    "textRun": {
+                      "content": "Projecte",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3124,
+                    "endIndex": 3125,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3125,
+              "endIndex": 3182,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3125,
+                    "endIndex": 3182,
+                    "textRun": {
+                      "content": "ECAM — Curs de creació d’entorns per a producció virtual\n",
+                      "textStyle": {
+                        "bold": true,
+                        "fontSize": {
+                          "magnitude": 15,
+                          "unit": "PT"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "headingId": "h.gkvh0cg2329k",
+                  "namedStyleType": "HEADING_1",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "magnitude": 16,
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 8,
+                    "unit": "PT"
+                  },
+                  "keepWithNext": true
+                }
+              }
+            },
+            {
+              "startIndex": 3182,
+              "endIndex": 3218,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3182,
+                    "endIndex": 3190,
+                    "textRun": {
+                      "content": "Període:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3190,
+                    "endIndex": 3218,
+                    "textRun": {
+                      "content": " gener de 2025 – actualitat\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3218,
+              "endIndex": 3266,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3218,
+                    "endIndex": 3225,
+                    "textRun": {
+                      "content": "Càrrec:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3225,
+                    "endIndex": 3266,
+                    "textRun": {
+                      "content": " Creador de continguts formatius i tutor\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3266,
+              "endIndex": 3279,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3266,
+                    "endIndex": 3273,
+                    "textRun": {
+                      "content": "Client:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3273,
+                    "endIndex": 3279,
+                    "textRun": {
+                      "content": " ECAM\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3279,
+              "endIndex": 3580,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3279,
+                    "endIndex": 3291,
+                    "textRun": {
+                      "content": "Descripció: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3291,
+                    "endIndex": 3579,
+                    "textRun": {
+                      "content": "Curs de creació d’entorns amb Unreal Engine per a producció virtual, desenvolupat en col·laboració amb l’ECAM. La meva aportació inclou l’elaboració dels continguts, la gravació de les lliçons en vídeo i la tutoria del curs, amb acompanyament de l’alumnat durant el procés d’aprenentatge.",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3579,
+                    "endIndex": 3580,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3580,
+              "endIndex": 3671,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3580,
+                    "endIndex": 3596,
+                    "textRun": {
+                      "content": "Enllaç del curs:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3596,
+                    "endIndex": 3597,
+                    "textRun": {
+                      "content": " ",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3597,
+                    "endIndex": 3670,
+                    "textRun": {
+                      "content": "https://vfx.ecam.es/curso/creacion-de-entornos-con-unreal-engine-para-vp/",
+                      "textStyle": {
+                        "underline": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.06666667,
+                              "green": 0.33333334,
+                              "blue": 0.8
+                            }
+                          }
+                        },
+                        "link": {
+                          "url": "https://vfx.ecam.es/curso/creacion-de-entornos-con-unreal-engine-para-vp/"
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3670,
+                    "endIndex": 3671,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3671,
+              "endIndex": 3672,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3671,
+                    "endIndex": 3672,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3672,
+              "endIndex": 3688,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3672,
+                    "endIndex": 3679,
+                    "textRun": {
+                      "content": "Tipus: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3679,
+                    "endIndex": 3687,
+                    "textRun": {
+                      "content": "Projecte",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3687,
+                    "endIndex": 3688,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3688,
+              "endIndex": 3689,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3688,
+                    "endIndex": 3689,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3689,
+              "endIndex": 3732,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3689,
+                    "endIndex": 3732,
+                    "textRun": {
+                      "content": "McKallan — Personatges 3D per a publicitat\n",
+                      "textStyle": {
+                        "bold": true,
+                        "fontSize": {
+                          "magnitude": 15,
+                          "unit": "PT"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "headingId": "h.yn6il3gxjpzy",
+                  "namedStyleType": "HEADING_1",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "magnitude": 16,
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 8,
+                    "unit": "PT"
+                  },
+                  "keepWithNext": true
+                }
+              }
+            },
+            {
+              "startIndex": 3732,
+              "endIndex": 3754,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3732,
+                    "endIndex": 3740,
+                    "textRun": {
+                      "content": "Període:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3740,
+                    "endIndex": 3754,
+                    "textRun": {
+                      "content": " març de 2026\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3754,
+              "endIndex": 3788,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3754,
+                    "endIndex": 3761,
+                    "textRun": {
+                      "content": "Càrrec:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3761,
+                    "endIndex": 3788,
+                    "textRun": {
+                      "content": " Artista de personatges 3D\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3788,
+              "endIndex": 3811,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3788,
+                    "endIndex": 3795,
+                    "textRun": {
+                      "content": "Client:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3795,
+                    "endIndex": 3811,
+                    "textRun": {
+                      "content": " Void and Logic\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 3811,
+              "endIndex": 4090,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 3811,
+                    "endIndex": 3823,
+                    "textRun": {
+                      "content": "Descripció: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 3823,
+                    "endIndex": 4090,
+                    "textRun": {
+                      "content": "Creació de tres personatges 3D per a una campanya publicitària de McKallan, amb un estil visual específic i coherent entre els tres dissenys. La meva tasca es va centrar en el modelatge i la texturització dels personatges d’acord amb l’estil definit per al projecte.\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4090,
+              "endIndex": 4091,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4090,
+                    "endIndex": 4091,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4091,
+              "endIndex": 4109,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4091,
+                    "endIndex": 4098,
+                    "textRun": {
+                      "content": "Tipus: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4098,
+                    "endIndex": 4108,
+                    "textRun": {
+                      "content": "Publicitat",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4108,
+                    "endIndex": 4109,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4109,
+              "endIndex": 4110,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4109,
+                    "endIndex": 4110,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4110,
+              "endIndex": 4146,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4110,
+                    "endIndex": 4146,
+                    "textRun": {
+                      "content": "Audi e-tron — Campanya publicitària\n",
+                      "textStyle": {
+                        "bold": true,
+                        "fontSize": {
+                          "magnitude": 15,
+                          "unit": "PT"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "headingId": "h.ondyfkanf7x4",
+                  "namedStyleType": "HEADING_1",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "magnitude": 16,
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 8,
+                    "unit": "PT"
+                  },
+                  "keepWithNext": true
+                }
+              }
+            },
+            {
+              "startIndex": 4146,
+              "endIndex": 4170,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4146,
+                    "endIndex": 4154,
+                    "textRun": {
+                      "content": "Període:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4154,
+                    "endIndex": 4170,
+                    "textRun": {
+                      "content": " febrer de 2021\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4170,
+              "endIndex": 4230,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4170,
+                    "endIndex": 4177,
+                    "textRun": {
+                      "content": "Càrrec:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4177,
+                    "endIndex": 4230,
+                    "textRun": {
+                      "content": " Artista d’Unreal Engine i artista tècnic en rodatge\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4230,
+              "endIndex": 4243,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4230,
+                    "endIndex": 4237,
+                    "textRun": {
+                      "content": "Client:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4237,
+                    "endIndex": 4243,
+                    "textRun": {
+                      "content": " Audi\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4243,
+              "endIndex": 4580,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4243,
+                    "endIndex": 4255,
+                    "textRun": {
+                      "content": "Descripció: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4255,
+                    "endIndex": 4580,
+                    "textRun": {
+                      "content": "Campanya d’Audi e-tron rodada a Londres amb producció virtual i croma, en col·laboració amb els equips de Magic Fennec i Mo-Sys. Com a membre de Magic Fennec, vaig treballar amb el director Sebastien Grousset en la previsualització de l’anunci i en l’ajust i l’optimització dels escenaris, a més de participar en el rodatge.\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4580,
+              "endIndex": 4581,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4580,
+                    "endIndex": 4581,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4581,
+              "endIndex": 4599,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4581,
+                    "endIndex": 4588,
+                    "textRun": {
+                      "content": "Tipus: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4588,
+                    "endIndex": 4598,
+                    "textRun": {
+                      "content": "Publicitat",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4598,
+                    "endIndex": 4599,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4599,
+              "endIndex": 4600,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4599,
+                    "endIndex": 4600,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4600,
+              "endIndex": 4605,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4600,
+                    "endIndex": 4605,
+                    "textRun": {
+                      "content": "Mapi\n",
+                      "textStyle": {
+                        "bold": true,
+                        "fontSize": {
+                          "magnitude": 15,
+                          "unit": "PT"
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "headingId": "h.qkyrxkjpn2me",
+                  "namedStyleType": "HEADING_1",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "magnitude": 16,
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 8,
+                    "unit": "PT"
+                  },
+                  "keepWithNext": true
+                }
+              }
+            },
+            {
+              "startIndex": 4605,
+              "endIndex": 4643,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4605,
+                    "endIndex": 4613,
+                    "textRun": {
+                      "content": "Període:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4613,
+                    "endIndex": 4643,
+                    "textRun": {
+                      "content": " juny de 2022 – agost de 2022\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4643,
+              "endIndex": 4678,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4643,
+                    "endIndex": 4650,
+                    "textRun": {
+                      "content": "Càrrec:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4650,
+                    "endIndex": 4678,
+                    "textRun": {
+                      "content": " Supervisor d’Unreal Engine\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4678,
+              "endIndex": 4691,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4678,
+                    "endIndex": 4685,
+                    "textRun": {
+                      "content": "Client:",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4685,
+                    "endIndex": 4691,
+                    "textRun": {
+                      "content": " RTVE\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 4691,
+              "endIndex": 5436,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 4691,
+                    "endIndex": 4703,
+                    "textRun": {
+                      "content": "Descripció: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 4703,
+                    "endIndex": 5436,
+                    "textRun": {
+                      "content": "Desenvolupament d’un personatge virtual renderitzat en temps real per a una producció multicàmera, amb seguiment de Mo-Sys per a les càmeres i per al cap virtual. Com a supervisor a Magic Fennec, en col·laboració amb Iralta, em vaig encarregar de programar i desenvolupar un sistema amb Unreal Engine i DMX per coordinar el funcionament del personatge amb la il·luminació del plató i els seus efectes.Durant el rodatge estava pendent de supervisar que tot el sistema funcioni correctament així com està en sincronia amb el realitzador per llençar els diferents efectes tant de llums com de partícules. A nivell artístic també vaig crear amb Niagara una gran quantitat d’efectes que s’anaven llançant i actualitzant en cada programa.\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 5436,
+              "endIndex": 5437,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 5436,
+                    "endIndex": 5437,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 5437,
+              "endIndex": 5456,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 5437,
+                    "endIndex": 5444,
+                    "textRun": {
+                      "content": "Tipus: ",
+                      "textStyle": {
+                        "bold": true,
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 5444,
+                    "endIndex": 5455,
+                    "textRun": {
+                      "content": "Programa TV",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "startIndex": 5455,
+                    "endIndex": 5456,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 5456,
+              "endIndex": 5457,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 5456,
+                    "endIndex": 5457,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 5457,
+              "endIndex": 5458,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 5457,
+                    "endIndex": 5458,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "foregroundColor": {
+                          "color": {
+                            "rgbColor": {
+                              "red": 0.14901961,
+                              "green": 0.14901961,
+                              "blue": 0.14901961
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT",
+                  "spaceAbove": {
+                    "unit": "PT"
+                  },
+                  "spaceBelow": {
+                    "magnitude": 6,
+                    "unit": "PT"
+                  }
+                }
+              }
+            },
+            {
+              "startIndex": 5458,
+              "endIndex": 5459,
+              "paragraph": {
+                "elements": [
+                  {
+                    "startIndex": 5458,
+                    "endIndex": 5459,
+                    "textRun": {
+                      "content": "\n",
+                      "textStyle": {
+                        "bold": true
+                      }
+                    }
+                  }
+                ],
+                "paragraphStyle": {
+                  "namedStyleType": "NORMAL_TEXT",
+                  "direction": "LEFT_TO_RIGHT"
+                }
+              }
+            }
+          ]
+        },
+        "headers": null,
+        "footers": null,
+        "footnotes": null,
+        "documentStyle": {
+          "background": {
+            "color": {}
+          },
+          "pageNumberStart": 1,
+          "marginTop": {
+            "magnitude": 72,
+            "unit": "PT"
+          },
+          "marginBottom": {
+            "magnitude": 72,
+            "unit": "PT"
+          },
+          "marginRight": {
+            "magnitude": 72,
+            "unit": "PT"
+          },
+          "marginLeft": {
+            "magnitude": 72,
+            "unit": "PT"
+          },
+          "pageSize": {
+            "height": {
+              "magnitude": 841.8897637795277,
+              "unit": "PT"
+            },
+            "width": {
+              "magnitude": 595.2755905511812,
+              "unit": "PT"
+            }
+          },
+          "marginHeader": {
+            "magnitude": 36,
+            "unit": "PT"
+          },
+          "marginFooter": {
+            "magnitude": 36,
+            "unit": "PT"
+          },
+          "useCustomHeaderFooterMargins": true,
+          "documentFormat": {
+            "documentMode": "PAGES"
+          }
+        },
+        "suggestedDocumentStyleChanges": null,
+        "namedStyles": {
+          "styles": [
+            {
+              "namedStyleType": "NORMAL_TEXT",
+              "textStyle": {
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "strikethrough": false,
+                "smallCaps": false,
+                "backgroundColor": {},
+                "foregroundColor": {
+                  "color": {
+                    "rgbColor": {}
+                  }
+                },
+                "fontSize": {
+                  "magnitude": 11,
+                  "unit": "PT"
+                },
+                "weightedFontFamily": {
+                  "fontFamily": "Arial",
+                  "weight": 400
+                },
+                "baselineOffset": "NONE"
+              },
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "alignment": "START",
+                "lineSpacing": 115,
+                "direction": "LEFT_TO_RIGHT",
+                "spacingMode": "COLLAPSE_LISTS",
+                "spaceAbove": {
+                  "unit": "PT"
+                },
+                "spaceBelow": {
+                  "unit": "PT"
+                },
+                "borderBetween": {
+                  "color": {},
+                  "width": {
+                    "unit": "PT"
+                  },
+                  "padding": {
+                    "unit": "PT"
+                  },
+                  "dashStyle": "SOLID"
+                },
+                "borderTop": {
+                  "color": {},
+                  "width": {
+                    "unit": "PT"
+                  },
+                  "padding": {
+                    "unit": "PT"
+                  },
+                  "dashStyle": "SOLID"
+                },
+                "borderBottom": {
+                  "color": {},
+                  "width": {
+                    "unit": "PT"
+                  },
+                  "padding": {
+                    "unit": "PT"
+                  },
+                  "dashStyle": "SOLID"
+                },
+                "borderLeft": {
+                  "color": {},
+                  "width": {
+                    "unit": "PT"
+                  },
+                  "padding": {
+                    "unit": "PT"
+                  },
+                  "dashStyle": "SOLID"
+                },
+                "borderRight": {
+                  "color": {},
+                  "width": {
+                    "unit": "PT"
+                  },
+                  "padding": {
+                    "unit": "PT"
+                  },
+                  "dashStyle": "SOLID"
+                },
+                "indentFirstLine": {
+                  "unit": "PT"
+                },
+                "indentStart": {
+                  "unit": "PT"
+                },
+                "indentEnd": {
+                  "unit": "PT"
+                },
+                "keepLinesTogether": false,
+                "keepWithNext": false,
+                "avoidWidowAndOrphan": true,
+                "shading": {
+                  "backgroundColor": {}
+                },
+                "pageBreakBefore": false
+              }
+            },
+            {
+              "namedStyleType": "HEADING_1",
+              "textStyle": {
+                "fontSize": {
+                  "magnitude": 20,
+                  "unit": "PT"
+                }
+              },
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT",
+                "spaceAbove": {
+                  "magnitude": 20,
+                  "unit": "PT"
+                },
+                "spaceBelow": {
+                  "magnitude": 6,
+                  "unit": "PT"
+                },
+                "keepLinesTogether": true,
+                "keepWithNext": true,
+                "pageBreakBefore": false
+              }
+            },
+            {
+              "namedStyleType": "HEADING_2",
+              "textStyle": {
+                "bold": false,
+                "fontSize": {
+                  "magnitude": 16,
+                  "unit": "PT"
+                }
+              },
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT",
+                "spaceAbove": {
+                  "magnitude": 18,
+                  "unit": "PT"
+                },
+                "spaceBelow": {
+                  "magnitude": 6,
+                  "unit": "PT"
+                },
+                "keepLinesTogether": true,
+                "keepWithNext": true,
+                "pageBreakBefore": false
+              }
+            },
+            {
+              "namedStyleType": "HEADING_3",
+              "textStyle": {
+                "bold": false,
+                "foregroundColor": {
+                  "color": {
+                    "rgbColor": {
+                      "red": 0.2627451,
+                      "green": 0.2627451,
+                      "blue": 0.2627451
+                    }
+                  }
+                },
+                "fontSize": {
+                  "magnitude": 14,
+                  "unit": "PT"
+                }
+              },
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT",
+                "spaceAbove": {
+                  "magnitude": 16,
+                  "unit": "PT"
+                },
+                "spaceBelow": {
+                  "magnitude": 4,
+                  "unit": "PT"
+                },
+                "keepLinesTogether": true,
+                "keepWithNext": true,
+                "pageBreakBefore": false
+              }
+            },
+            {
+              "namedStyleType": "HEADING_4",
+              "textStyle": {
+                "foregroundColor": {
+                  "color": {
+                    "rgbColor": {
+                      "red": 0.4,
+                      "green": 0.4,
+                      "blue": 0.4
+                    }
+                  }
+                },
+                "fontSize": {
+                  "magnitude": 12,
+                  "unit": "PT"
+                }
+              },
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT",
+                "spaceAbove": {
+                  "magnitude": 14,
+                  "unit": "PT"
+                },
+                "spaceBelow": {
+                  "magnitude": 4,
+                  "unit": "PT"
+                },
+                "keepLinesTogether": true,
+                "keepWithNext": true,
+                "pageBreakBefore": false
+              }
+            },
+            {
+              "namedStyleType": "HEADING_5",
+              "textStyle": {
+                "foregroundColor": {
+                  "color": {
+                    "rgbColor": {
+                      "red": 0.4,
+                      "green": 0.4,
+                      "blue": 0.4
+                    }
+                  }
+                },
+                "fontSize": {
+                  "magnitude": 11,
+                  "unit": "PT"
+                }
+              },
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT",
+                "spaceAbove": {
+                  "magnitude": 12,
+                  "unit": "PT"
+                },
+                "spaceBelow": {
+                  "magnitude": 4,
+                  "unit": "PT"
+                },
+                "keepLinesTogether": true,
+                "keepWithNext": true,
+                "pageBreakBefore": false
+              }
+            },
+            {
+              "namedStyleType": "HEADING_6",
+              "textStyle": {
+                "italic": true,
+                "foregroundColor": {
+                  "color": {
+                    "rgbColor": {
+                      "red": 0.4,
+                      "green": 0.4,
+                      "blue": 0.4
+                    }
+                  }
+                },
+                "fontSize": {
+                  "magnitude": 11,
+                  "unit": "PT"
+                }
+              },
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT",
+                "spaceAbove": {
+                  "magnitude": 12,
+                  "unit": "PT"
+                },
+                "spaceBelow": {
+                  "magnitude": 4,
+                  "unit": "PT"
+                },
+                "keepLinesTogether": true,
+                "keepWithNext": true,
+                "pageBreakBefore": false
+              }
+            },
+            {
+              "namedStyleType": "TITLE",
+              "textStyle": {
+                "fontSize": {
+                  "magnitude": 26,
+                  "unit": "PT"
+                }
+              },
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT",
+                "spaceAbove": {
+                  "unit": "PT"
+                },
+                "spaceBelow": {
+                  "magnitude": 3,
+                  "unit": "PT"
+                },
+                "keepLinesTogether": true,
+                "keepWithNext": true,
+                "pageBreakBefore": false
+              }
+            },
+            {
+              "namedStyleType": "SUBTITLE",
+              "textStyle": {
+                "italic": false,
+                "foregroundColor": {
+                  "color": {
+                    "rgbColor": {
+                      "red": 0.4,
+                      "green": 0.4,
+                      "blue": 0.4
+                    }
+                  }
+                },
+                "fontSize": {
+                  "magnitude": 15,
+                  "unit": "PT"
+                },
+                "weightedFontFamily": {
+                  "fontFamily": "Arial",
+                  "weight": 400
+                }
+              },
+              "paragraphStyle": {
+                "namedStyleType": "NORMAL_TEXT",
+                "direction": "LEFT_TO_RIGHT",
+                "spaceAbove": {
+                  "unit": "PT"
+                },
+                "spaceBelow": {
+                  "magnitude": 16,
+                  "unit": "PT"
+                },
+                "keepLinesTogether": true,
+                "keepWithNext": true,
+                "pageBreakBefore": false
+              }
+            }
+          ]
+        },
+        "suggestedNamedStylesChanges": null,
+        "lists": null,
+        "namedRanges": null,
+        "inlineObjects": null,
+        "positionedObjects": null,
+        "documentId": "1Ip8h_51g7JUlGBa3rySRva38HY1zbaKE1VNc-p5NEos",
+        "document_url": "https://docs.google.com/document/d/1Ip8h_51g7JUlGBa3rySRva38HY1zbaKE1VNc-p5NEos"
+      }
+    ],
+    "document_url": "https://docs.google.com/document/d/1Ip8h_51g7JUlGBa3rySRva38HY1zbaKE1VNc-p5NEos"
+  },
+  "isError": false
+}

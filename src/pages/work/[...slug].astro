@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import PortfolioView from '@/components/portfolio/PortfolioView.astro';
 export async function getStaticPaths() {
-  return (await getCollection('projects')).map((project) => ({
+  return (await getCollection('projects', ({ data }) => data.visible)).map((project) => ({
     params: { slug: project.id },
   }));
 }

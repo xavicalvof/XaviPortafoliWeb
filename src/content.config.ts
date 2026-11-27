@@ -57,6 +57,8 @@ const projects = defineCollection({
       summary: z.string(),
       description: z.string().optional(),
       cover: image().optional(),
+      coverOrientation: z.enum(['portrait', 'landscape']).default('landscape'),
+      visible: z.boolean().default(true),
       period: z.string().optional(),
       context: z.string().optional(),
       contribution: z.string().optional(),

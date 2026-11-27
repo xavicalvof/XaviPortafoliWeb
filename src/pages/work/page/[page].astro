@@ -16,7 +16,7 @@ export const getStaticPaths = (async () => {
     'northstar-civic-platform',
     'morrow-studio',
   ];
-  const projects = (await getCollection('projects')).sort(
+  const projects = (await getCollection('projects', ({ data }) => data.visible)).sort(
     (a, b) => projectOrder.indexOf(a.id) - projectOrder.indexOf(b.id),
   );
   const perPage = Math.max(1, Math.floor(siteConfig.portfolio.projectsPerPage));

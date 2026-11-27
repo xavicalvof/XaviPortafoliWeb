@@ -33,6 +33,9 @@ for (let i = 0; i < records.length; i++) {
       ? ''
       : description.slice(split).replace('efectes.Durant', 'efectes. Durant');
   const data = {
+    visible: field('Visibilitat')
+      ? !/^(ocult|no visible|hidden|not visible)$/i.test(field('Visibilitat'))
+      : !/^visible:\s*false\s*$/m.test(readFileSync(`src/content/projects/${record.id}.md`, 'utf8')),
     title: record.heading,
     summary: context,
     description,

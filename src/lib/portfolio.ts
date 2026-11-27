@@ -1,7 +1,7 @@
 import type { ImageMetadata } from 'astro';
 import type { Language } from './i18n';
 import { withBase } from './url';
-import homeImage from '@/assets/images/ai/home.png';
+import homeImage from '@/assets/images/Galería/Cafetal_07AM_1.55.1_1.50.1 (1).jpg';
 import environments from '@/assets/images/ai/environments.png';
 import virtualProduction from '@/assets/images/ai/virtual-production.png';
 import immersive from '@/assets/images/ai/immersive.png';

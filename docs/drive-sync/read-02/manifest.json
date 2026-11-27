@@ -1,0 +1,57 @@
+{
+  "bridgeVersion": "3.6",
+  "kind": "google-docs-trusted-read",
+  "status": "complete",
+  "outputDir": "/D:/Work/WebProtafoli/XaviPortafoliWeb/docs/drive-sync/read-02",
+  "target": {
+    "documentId": "1Ip8h_51g7JUlGBa3rySRva38HY1zbaKE1VNc-p5NEos",
+    "title": "Projectes",
+    "revisionId": "ANLCKQmD7JtTsJC-3yWpJFKA7lMCb6ipyWHF10apPofJ6Z7AAaCCa_EdV1ZwBtVy2SKjPV-tEzFNM7t1pXH6U4kuub6t34svP4XVfKfmIhs",
+    "documentUrl": "https://docs.google.com/document/d/1Ip8h_51g7JUlGBa3rySRva38HY1zbaKE1VNc-p5NEos",
+    "selectedTabId": null
+  },
+  "dropdownMetadata": {
+    "status": "unavailable",
+    "resolvedTool": null,
+    "authoritative": false,
+    "count": 0
+  },
+  "controlAwareness": {
+    "hasProtectedControls": false,
+    "authoritativeDropdownCount": 0,
+    "opaqueControlCount": 0,
+    "affectedParagraphCount": 0,
+    "nativeElementCounts": {},
+    "preservationRequired": false,
+    "recommendedBehavior": "No protected controls were detected in the scanned scope."
+  },
+  "warnings": [],
+  "files": {
+    "document_result": {
+      "path": "/D:/Work/WebProtafoli/XaviPortafoliWeb/docs/drive-sync/read-02/document-result.json",
+      "bytes": 135610,
+      "sha256": "6e2482c6a6ac883d74b87cb2af286f979d41470a626877adbd939fd9375206d1"
+    },
+    "control_inventory": {
+      "path": "/D:/Work/WebProtafoli/XaviPortafoliWeb/docs/drive-sync/read-02/control-inventory.json",
+      "bytes": 1014,
+      "sha256": "ede3f20b4d12bb2008d238de9d361972d51704547b9f6d490e9edde3ced972ed"
+    },
+    "document_outline": {
+      "path": "/D:/Work/WebProtafoli/XaviPortafoliWeb/docs/drive-sync/read-02/document-outline.json",
+      "bytes": 33925,
+      "sha256": "e4fc6d46c40aaa841bb8d74cd8543ab6dea3b4dd4a1b12008ba68ea8b55c20ea"
+    },
+    "document_text": {
+      "path": "/D:/Work/WebProtafoli/XaviPortafoliWeb/docs/drive-sync/read-02/document-text.md",
+      "bytes": 9036,
+      "sha256": "4368bb423d75aa809217446584d5c3b3fc24764d19749a8df2a5c9e4cdce110f"
+    },
+    "receipt": {
+      "path": "/D:/Work/WebProtafoli/XaviPortafoliWeb/docs/drive-sync/read-02/receipt.json",
+      "bytes": 945,
+      "sha256": "d22ad4f1fc9ab5ab266005106529d95d1179d9c3bdca55d159dc91ee519b1924"
+    }
+  },
+  "error": null
+}
